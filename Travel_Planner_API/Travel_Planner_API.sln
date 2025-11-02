@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Travel_Planner_API", "Travel_Planner_API.csproj", "{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "..\DAL\DAL.csproj", "{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "..\BLL\BLL.csproj", "{2D7052C7-8C74-4B84-8631-A4412D3C4684}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D7052C7-8C74-4B84-8631-A4412D3C4684}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D7052C7-8C74-4B84-8631-A4412D3C4684}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D7052C7-8C74-4B84-8631-A4412D3C4684}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D7052C7-8C74-4B84-8631-A4412D3C4684}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89AD0F5A-ABFF-4D33-ACAB-893E4A7CE62B}
+	EndGlobalSection
+EndGlobal

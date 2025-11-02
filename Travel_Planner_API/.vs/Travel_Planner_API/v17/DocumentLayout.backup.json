@@ -1,0 +1,847 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Travel_Planner_API\\Travel_Planner_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\services\\destinationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\services\\bookingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\repos\\travelerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\interfaces\\itripread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\repos\\bookingrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\repos\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\interfaces\\ibookingread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\interfaces\\idestinationread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\interfaces\\iexpenseread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\ef\\travelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\services\\tripservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\services\\travelerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\services\\expenseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7052C7-8C74-4B84-8631-A4412D3C4684}|..\\BLL\\BLL.csproj|d:\\travel_planner_api\\bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\controllers\\travelercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:controllers\\travelercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\ef\\tables\\traveler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\migrations\\202510111853054_updatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A5A31B-DE5C-4EA0-9D91-DE6BBFE3BAAA}|..\\DAL\\DAL.csproj|d:\\travel_planner_api\\dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|D:\\Travel_Planner_API\\Travel_Planner_API\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{73C24BCB-98A9-4520-BDF9-D584FE2E99A9}|Travel_Planner_API.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\DTOs\\BookingDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\DTOs\\DestinationDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\DTOs\\ExpenseDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\DTOs\\TravelerDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\DTOs\\TripDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\EF\\TravelContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Services\\ExpenseServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Services\\BookingServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Services\\TripServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Services\\DestinationServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Services\\TravelerServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\Repos\\BookingRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Helpers\\MapperConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\Repos\\ExpenseRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\Repos\\TripRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\DataAccessFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\Repos\\DestinationRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\Repos\\TravelerRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\Repos\\Repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\interfaces\\IBookingRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\interfaces\\IExpenseRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\interfaces\\IDestinationRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\interfaces\\ITripRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\interfaces\\ITravelerRead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DAL\\interfaces\\IRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\BLL\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TravelerRepo.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\Repos\\TravelerRepo.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repos\\TravelerRepo.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\Repos\\TravelerRepo.cs",
+              "RelativeToolTip": "..\\DAL\\Repos\\TravelerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:42:48.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITripRead.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\interfaces\\ITripRead.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\interfaces\\ITripRead.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\interfaces\\ITripRead.cs",
+              "RelativeToolTip": "..\\DAL\\interfaces\\ITripRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:41:38.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDestinationRead.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\interfaces\\IDestinationRead.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\interfaces\\IDestinationRead.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\interfaces\\IDestinationRead.cs",
+              "RelativeToolTip": "..\\DAL\\interfaces\\IDestinationRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:41:29.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingServices.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\Services\\BookingServices.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\BookingServices.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\Services\\BookingServices.cs*",
+              "RelativeToolTip": "..\\BLL\\Services\\BookingServices.cs*",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T04:39:37.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBookingRead.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\interfaces\\IBookingRead.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\interfaces\\IBookingRead.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\interfaces\\IBookingRead.cs",
+              "RelativeToolTip": "..\\DAL\\interfaces\\IBookingRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:13:09.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repo.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\Repos\\Repo.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repos\\Repo.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\Repos\\Repo.cs",
+              "RelativeToolTip": "..\\DAL\\Repos\\Repo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:15:18.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingDTO.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\DTOs\\BookingDTO.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\DTOs\\BookingDTO.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\DTOs\\BookingDTO.cs",
+              "RelativeToolTip": "..\\BLL\\DTOs\\BookingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:23:14.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DestinationServices.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\Services\\DestinationServices.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\DestinationServices.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\Services\\DestinationServices.cs*",
+              "RelativeToolTip": "..\\BLL\\Services\\DestinationServices.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwDoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:25:40.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IExpenseRead.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\interfaces\\IExpenseRead.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\interfaces\\IExpenseRead.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\interfaces\\IExpenseRead.cs",
+              "RelativeToolTip": "..\\DAL\\interfaces\\IExpenseRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:41:21.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TripServices.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\Services\\TripServices.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\TripServices.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\Services\\TripServices.cs*",
+              "RelativeToolTip": "..\\BLL\\Services\\TripServices.cs*",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwEsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:28:18.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingRepo.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\Repos\\BookingRepo.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Repos\\BookingRepo.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\Repos\\BookingRepo.cs",
+              "RelativeToolTip": "..\\DAL\\Repos\\BookingRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:15:05.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TravelerServices.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\Services\\TravelerServices.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\TravelerServices.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\Services\\TravelerServices.cs*",
+              "RelativeToolTip": "..\\BLL\\Services\\TravelerServices.cs*",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:27:46.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExpenseServices.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\Services\\ExpenseServices.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\ExpenseServices.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\Services\\ExpenseServices.cs*",
+              "RelativeToolTip": "..\\BLL\\Services\\ExpenseServices.cs*",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwEIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:26:59.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TravelContext.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\EF\\TravelContext.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\EF\\TravelContext.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\EF\\TravelContext.cs",
+              "RelativeToolTip": "..\\DAL\\EF\\TravelContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:11:02.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\interfaces\\IRepo.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\interfaces\\IRepo.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\interfaces\\IRepo.cs",
+              "RelativeToolTip": "..\\DAL\\interfaces\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:12:39.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\DataAccessFactory.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "..\\DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:21:51.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Class1.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\BLL\\Class1.cs",
+              "RelativeToolTip": "..\\BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T04:39:50.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Traveler.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\EF\\Tables\\Traveler.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\EF\\Tables\\Traveler.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\EF\\Tables\\Traveler.cs",
+              "RelativeToolTip": "..\\DAL\\EF\\Tables\\Traveler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T04:31:16.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DestinationController.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\DestinationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DestinationController.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\DestinationController.cs",
+              "RelativeToolTip": "Controllers\\DestinationController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwCIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:51:50.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TravelerDTO.cs",
+              "DocumentMoniker": "D:\\BLL\\DTOs\\TravelerDTO.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\DTOs\\TravelerDTO.cs",
+              "ToolTip": "D:\\BLL\\DTOs\\TravelerDTO.cs",
+              "RelativeToolTip": "..\\..\\BLL\\DTOs\\TravelerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:39:39.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TripDTO.cs",
+              "DocumentMoniker": "D:\\BLL\\DTOs\\TripDTO.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\DTOs\\TripDTO.cs",
+              "ToolTip": "D:\\BLL\\DTOs\\TripDTO.cs",
+              "RelativeToolTip": "..\\..\\BLL\\DTOs\\TripDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:40:54.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExpenseController.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\ExpenseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExpenseController.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\ExpenseController.cs",
+              "RelativeToolTip": "Controllers\\ExpenseController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:54:27.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingController.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Controllers\\BookingController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:53:25.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TravelerController.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\TravelerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TravelerController.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\TravelerController.cs",
+              "RelativeToolTip": "Controllers\\TravelerController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:50:59.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TripController.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\TripController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TripController.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\Controllers\\TripController.cs",
+              "RelativeToolTip": "Controllers\\TripController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:52:35.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "202510111853054_UpdateData.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\Migrations\\202510111853054_UpdateData.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Migrations\\202510111853054_UpdateData.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\Migrations\\202510111853054_UpdateData.cs",
+              "RelativeToolTip": "..\\DAL\\Migrations\\202510111853054_UpdateData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:53:13.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ExpenseDTO.cs",
+              "DocumentMoniker": "D:\\BLL\\DTOs\\ExpenseDTO.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\DTOs\\ExpenseDTO.cs",
+              "ToolTip": "D:\\BLL\\DTOs\\ExpenseDTO.cs",
+              "RelativeToolTip": "..\\..\\BLL\\DTOs\\ExpenseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:42:18.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DestinationDTO.cs",
+              "DocumentMoniker": "D:\\BLL\\DTOs\\DestinationDTO.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\DTOs\\DestinationDTO.cs",
+              "ToolTip": "D:\\BLL\\DTOs\\DestinationDTO.cs",
+              "RelativeToolTip": "..\\..\\BLL\\DTOs\\DestinationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:40:14.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:55:07.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\DAL\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\Travel_Planner_API\\DAL\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "..\\DAL\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:49:51.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Travel_Planner_API\\Travel_Planner_API\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\Travel_Planner_API\\Travel_Planner_API\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADUAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-06T18:56:36.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BookingDTO.cs",
+              "DocumentMoniker": "D:\\BLL\\DTOs\\BookingDTO.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\DTOs\\BookingDTO.cs",
+              "ToolTip": "D:\\BLL\\DTOs\\BookingDTO.cs",
+              "RelativeToolTip": "..\\..\\BLL\\DTOs\\BookingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:41:37.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TravelContext.cs",
+              "DocumentMoniker": "D:\\DAL\\EF\\TravelContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\EF\\TravelContext.cs",
+              "ToolTip": "D:\\DAL\\EF\\TravelContext.cs",
+              "RelativeToolTip": "..\\..\\DAL\\EF\\TravelContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:22:55.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ExpenseServices.cs",
+              "DocumentMoniker": "D:\\BLL\\Services\\ExpenseServices.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Services\\ExpenseServices.cs",
+              "ToolTip": "D:\\BLL\\Services\\ExpenseServices.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Services\\ExpenseServices.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwv0oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:48:47.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BookingServices.cs",
+              "DocumentMoniker": "D:\\BLL\\Services\\BookingServices.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Services\\BookingServices.cs",
+              "ToolTip": "D:\\BLL\\Services\\BookingServices.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Services\\BookingServices.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvzoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:48:04.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TripServices.cs",
+              "DocumentMoniker": "D:\\BLL\\Services\\TripServices.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Services\\TripServices.cs",
+              "ToolTip": "D:\\BLL\\Services\\TripServices.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Services\\TripServices.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwv1YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:47:23.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DestinationServices.cs",
+              "DocumentMoniker": "D:\\BLL\\Services\\DestinationServices.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Services\\DestinationServices.cs",
+              "ToolTip": "D:\\BLL\\Services\\DestinationServices.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Services\\DestinationServices.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAADwv0QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:46:43.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TravelerServices.cs",
+              "DocumentMoniker": "D:\\BLL\\Services\\TravelerServices.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Services\\TravelerServices.cs",
+              "ToolTip": "D:\\BLL\\Services\\TravelerServices.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Services\\TravelerServices.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvzoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:46:06.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BookingRepo.cs",
+              "DocumentMoniker": "D:\\DAL\\Repos\\BookingRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\Repos\\BookingRepo.cs",
+              "ToolTip": "D:\\DAL\\Repos\\BookingRepo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\Repos\\BookingRepo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:33:49.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MapperConfig.cs",
+              "DocumentMoniker": "D:\\BLL\\Helpers\\MapperConfig.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Helpers\\MapperConfig.cs",
+              "ToolTip": "D:\\BLL\\Helpers\\MapperConfig.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Helpers\\MapperConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:38:38.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ExpenseRepo.cs",
+              "DocumentMoniker": "D:\\DAL\\Repos\\ExpenseRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\Repos\\ExpenseRepo.cs",
+              "ToolTip": "D:\\DAL\\Repos\\ExpenseRepo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\Repos\\ExpenseRepo.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:34:21.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TripRepo.cs",
+              "DocumentMoniker": "D:\\DAL\\Repos\\TripRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\Repos\\TripRepo.cs",
+              "ToolTip": "D:\\DAL\\Repos\\TripRepo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\Repos\\TripRepo.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwDgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:33:00.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "D:\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\DataAccessFactory.cs",
+              "ToolTip": "D:\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "..\\..\\DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:02:53.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DestinationRepo.cs",
+              "DocumentMoniker": "D:\\DAL\\Repos\\DestinationRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\Repos\\DestinationRepo.cs",
+              "ToolTip": "D:\\DAL\\Repos\\DestinationRepo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\Repos\\DestinationRepo.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:32:16.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TravelerRepo.cs",
+              "DocumentMoniker": "D:\\DAL\\Repos\\TravelerRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\Repos\\TravelerRepo.cs",
+              "ToolTip": "D:\\DAL\\Repos\\TravelerRepo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\Repos\\TravelerRepo.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:31:13.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Repo.cs",
+              "DocumentMoniker": "D:\\DAL\\Repos\\Repo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\Repos\\Repo.cs",
+              "ToolTip": "D:\\DAL\\Repos\\Repo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\Repos\\Repo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:30:23.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IBookingRead.cs",
+              "DocumentMoniker": "D:\\DAL\\interfaces\\IBookingRead.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\interfaces\\IBookingRead.cs",
+              "ToolTip": "D:\\DAL\\interfaces\\IBookingRead.cs",
+              "RelativeToolTip": "..\\..\\DAL\\interfaces\\IBookingRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:29:07.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IExpenseRead.cs",
+              "DocumentMoniker": "D:\\DAL\\interfaces\\IExpenseRead.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\interfaces\\IExpenseRead.cs",
+              "ToolTip": "D:\\DAL\\interfaces\\IExpenseRead.cs",
+              "RelativeToolTip": "..\\..\\DAL\\interfaces\\IExpenseRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:28:29.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IDestinationRead.cs",
+              "DocumentMoniker": "D:\\DAL\\interfaces\\IDestinationRead.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\interfaces\\IDestinationRead.cs",
+              "ToolTip": "D:\\DAL\\interfaces\\IDestinationRead.cs",
+              "RelativeToolTip": "..\\..\\DAL\\interfaces\\IDestinationRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:27:53.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ITripRead.cs",
+              "DocumentMoniker": "D:\\DAL\\interfaces\\ITripRead.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\interfaces\\ITripRead.cs",
+              "ToolTip": "D:\\DAL\\interfaces\\ITripRead.cs",
+              "RelativeToolTip": "..\\..\\DAL\\interfaces\\ITripRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:26:40.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ITravelerRead.cs",
+              "DocumentMoniker": "D:\\DAL\\interfaces\\ITravelerRead.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\interfaces\\ITravelerRead.cs",
+              "ToolTip": "D:\\DAL\\interfaces\\ITravelerRead.cs",
+              "RelativeToolTip": "..\\..\\DAL\\interfaces\\ITravelerRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:25:47.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "D:\\DAL\\interfaces\\IRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\DAL\\interfaces\\IRepo.cs",
+              "ToolTip": "D:\\DAL\\interfaces\\IRepo.cs",
+              "RelativeToolTip": "..\\..\\DAL\\interfaces\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:25:04.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\BLL\\Class1.cs",
+              "ToolTip": "D:\\BLL\\Class1.cs",
+              "RelativeToolTip": "..\\..\\BLL\\Class1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:03:14.408Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
